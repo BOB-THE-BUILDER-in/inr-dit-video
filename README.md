@@ -1,6 +1,8 @@
 # INR-DiT Video
 
 ![generated faces from noise](samples/gen_012000.png)
+*Faces generated from pure noise. Below: how structure emerges over training (1k → 12k steps).*
+![training progression](samples/gen_001000.png)
 
 A from-scratch generative video pipeline that diffuses a **neural representation**, not pixels.
 
