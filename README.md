@@ -1,5 +1,7 @@
 # INR-DiT Video
 
+![generated faces from noise](samples/gen_012000.png)
+
 A from-scratch generative video pipeline that diffuses a **neural representation**, not pixels.
 
 **Pipeline:** noise -> DiT (generates a latent grid) -> INR decoder (renders patches) -> video.
